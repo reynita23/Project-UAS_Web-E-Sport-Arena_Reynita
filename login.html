@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Masuk / Daftar | E-Sport Arena</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body data-page="auth">
+    <main class="auth-page">
+        <section class="auth-wrap">
+            <div class="auth-visual">
+                <div><a class="brand" href="login.html"><span
+                            class="brand-mark">EA</span><span><b>E-SPORT</b><small>ARENA MANAGEMENT</small></span></a>
+                    <h1>Enter the arena.<br><span>Own the game.</span></h1>
+                    <p>Platform pengelolaan turnamen esports untuk mencari kompetisi, mengelola tim, memantau jadwal,
+                        dan membangun komunitas.</p>
+                </div>
+                <div style="font-size:11px;color:#cbd6f7">REYNITA MAULINA ANGGRAINI · 241091700334</div>
+            </div>
+            <div class="auth-form">
+                <div style="display:flex;justify-content:space-between;align-items:center"><span
+                        class="kicker">UNIVERSAL ACCOUNT</span><button class="icon-btn" id="authTheme"
+                        title="Ganti tema">☼</button></div>
+                <h2 id="authTitle">Selamat datang kembali</h2>
+                <p id="authDesc">Masuk ke akun E-Sport Arena untuk melanjutkan.</p>
+                <div class="auth-tabs"><button id="tabLogin" class="active" type="button">Masuk</button><button
+                        id="tabRegister" type="button">Daftar</button></div>
+                <form id="authForm">
+                    <div class="form-field" id="authNameWrap"><label>Nama Lengkap</label><input class="field"
+                            name="name" placeholder="Masukkan nama lengkap" minlength="3"></div>
+                    <div class="form-field"><label>Email</label><input class="field" name="email" type="email"
+                            placeholder="nama@email.com" required></div>
+                    <div class="form-field"><label>Password</label><input class="field" name="password" type="password"
+                            placeholder="Minimal 6 karakter" minlength="6" required></div><button
+                        class="btn btn-primary" id="authSubmit">Masuk ke Arena</button>
+                </form>
+                <div class="auth-hint"><b>Akun demo administrator</b><br>Email: admin@esportarena.id<br>Password:
+                    Admin123!<br><br>Pengguna baru dapat membuat akun melalui tab Daftar. Pendaftaran umum otomatis
+                    menjadi akun User.</div>
+            </div>
+        </section>
+    </main>
+    <div id="toastContainer" class="toast-container"></div>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/app.js"></script>
+</body>
+
+</html>
